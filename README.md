@@ -1,0 +1,50 @@
+# BaroWatch MCP server
+
+Query live 96-hour barometric pressure-drop velocity (`Δ3h` / `Δ6h`), migraine trigger risk windows, high-elevation MSL vs. ambient station pressure, localized US AQI / Canadian AQHI, pre-front fishing bite windows, and subscribeable `.ics` alert calendar feeds from any AI assistant or agent.
+
+Covers any global city or 5-digit U.S. ZIP code with live multi-model atmospheric telemetry (Open-Meteo + MET Norway Locationforecast 2.0, NOAA NWS alerts, EPA AirNow).
+
+- **Endpoint (Streamable HTTP):** `https://barowatch.com/mcp`
+- **Auth:** none. Free read-only access (60 req/min/IP).
+- **Registry ID:** `com.barowatch/pressure-radar`
+- **Docs:** https://barowatch.com/docs · **API (OpenAPI 3.1):** https://barowatch.com/openapi.json · **Agent Skill:** https://barowatch.com/skill.md
+
+## Connect
+
+Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Code, and any MCP client supporting Streamable HTTP (`2025-03-26`): add a remote server with the URL `https://barowatch.com/mcp`.
+
+```json
+{
+  "mcpServers": {
+    "barowatch": {
+      "type": "http",
+      "url": "https://barowatch.com/mcp"
+    }
+  }
+}
+```
+
+## Tools (4, all read-only)
+
+| Tool | What it does |
+| :--- | :--- |
+| `get_migraine_pressure_risk` | Immediate 6-hour verdict, risk band (`low` / `moderate` / `elevated` / `critical`), peak `Δ6h` drop & local onset window, sea-level MSL + ambient elevation pressure, US AQI or Canadian AQHI, and active NOAA NWS alerts |
+| `get_72h_pressure_drops` | Grouped trigger drop windows and rapid post-front rebound climbs (`>= +5.0 hPa/6h`) over the next 72 hours with local wall-clock timestamps and `Δ3h`/`Δ6h` timeline |
+| `get_fishing_bite_window` | 72-hour angler front analysis (`steady_structure` / `prime_prefont` / `aggressive_front` / `post_front_risk`), peak pre-front bite window (`-1.0` to `-4.4 hPa/6h`), wind, and cloud cover |
+| `export_alert_ics_url` | Direct subscribeable Google/Apple Calendar `.ics` feed URL with 2-hour pre-front alarms for migraine or fishing alerts |
+
+## Example prompts
+
+- "Will barometric pressure drop enough in London over the next 72 hours to trigger a migraine?"
+- "Compare sea-level MSL and ambient barometric pressure for Denver today."
+- "Check Toronto barometric pressure risk and Canadian AQHI for the next 48 hours."
+- "When is the best pre-front bass fishing bite window near Orlando this week?"
+- "Give me a subscribeable .ics calendar alert URL for pressure drops >= 5 hPa/6h in Chicago."
+
+## Agent Skill
+
+This repository also includes `SKILL.md` for Agent Skills compatible clients and `skills.sh`.
+
+---
+
+This repository holds the MCP registry listing (`server.json`), client manifest (`mcp.json`), Agent Skill (`SKILL.md`), and documentation. BaroWatch is operated by **Luli Labs Limited** (UK Company No. 16050221) and provides informational atmospheric telemetry only (not medical advice). Contact: hello@barowatch.com.

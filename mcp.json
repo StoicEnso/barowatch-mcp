@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "barowatch": {
+      "url": "https://barowatch.com/mcp",
+      "transport": "streamable-http",
+      "description": "Free read-only 96-hour barometric pressure-drop velocity, migraine risk windows, Canadian AQHI / US AQI, fishing bite windows, and .ics calendar feeds by BaroWatch (Luli Labs Limited)."
+    }
+  }
+}

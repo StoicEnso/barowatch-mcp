@@ -1,5 +1,7 @@
 # BaroWatch MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stoicenso-barowatch-mcp-ba6cef01/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stoicenso-barowatch-mcp-ba6cef01)
+
 Query live 96-hour barometric pressure-drop velocity (`Δ3h` / `Δ6h`), migraine trigger risk windows, high-elevation MSL vs. ambient station pressure, localized US AQI / Canadian AQHI, pre-front fishing bite windows, and subscribeable `.ics` alert calendar feeds from any AI assistant or agent.
 
 Covers any global city or 5-digit U.S. ZIP code with live multi-model atmospheric telemetry (Open-Meteo + MET Norway Locationforecast 2.0, NOAA NWS alerts, EPA AirNow).

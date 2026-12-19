@@ -74,6 +74,14 @@ claude mcp add --transport http barowatch https://barowatch.com/mcp
 - **Research Guide:** [Barometric Pressure Drop Thresholds Guide](https://barowatch.com/guides/barometric-pressure-drop-threshold)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/barometric-pressure-volatility-dataset (CC BY 4.0)](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)
 
+## Video Walkthroughs
+
+Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channel/UClLEThwRglDhJ7dhdsioT0Q)
+
+- [Best Barometric Pressure App for Migraines 2027? (Live Test)](https://youtu.be/_PIUiwpZR7g) (full walkthrough of live 72-hour pressure-drop velocity forecasts and `.ics` alerts)
+- [Best Barometric Pressure Migraine Tools 2027 (No Apple Watch Needed)](https://youtu.be/r8yijQVsSmQ) (comparison of web, PWA, and calendar tools; BaroWatch is a standalone web and MCP radar, not an Apple Watch app)
+- [Why Your Weather App Misses Migraine Pressure Drops #shorts](https://youtube.com/shorts/fhW5Z2Gcg-s) (60-second Short explaining 6-hour drop velocity thresholds)
+
 ## Example prompts
 
 - "Will barometric pressure drop enough in London over the next 72 hours to trigger a migraine?"

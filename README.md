@@ -10,6 +10,8 @@ BaroWatch is a standalone web application, API, and Remote MCP barometric pressu
 - **Auth:** none. Free read-only access (60 req/min/IP).
 - **Registry ID:** `com.barowatch/pressure-radar`
 - **Docs:** https://barowatch.com/docs · **API (OpenAPI 3.1):** https://barowatch.com/openapi.json · **Agent Skill:** https://barowatch.com/skill.md
+- **MCP Server Card (SEP-1649):** https://barowatch.com/.well-known/mcp/server-card.json
+- **Google A2A Agent Card:** https://barowatch.com/.well-known/agent.json (alias: https://barowatch.com/.well-known/agent-card.json)
 
 ## Connect
 

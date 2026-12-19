@@ -1,8 +1,10 @@
 # BaroWatch MCP server
 
+[![BaroWatch MCP connector](https://glama.ai/mcp/connectors/com.barowatch/pressure-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.barowatch/pressure-radar)
+
 Query live 96-hour barometric pressure-drop velocity (`Δ3h` / `Δ6h`), migraine trigger risk windows, high-elevation MSL vs. ambient station pressure, localized US AQI / Canadian AQHI, pre-front fishing bite windows, and subscribeable `.ics` alert calendar feeds from any AI assistant or agent.
 
-Covers any global city or 5-digit U.S. ZIP code with live multi-model atmospheric telemetry (Open-Meteo + MET Norway Locationforecast 2.0, NOAA NWS alerts, EPA AirNow).
+BaroWatch is a standalone web application, API, and Remote MCP barometric pressure radar (not an Apple Watch app). Covers any global city or 5-digit U.S. ZIP code with live multi-model atmospheric telemetry (Open-Meteo + MET Norway Locationforecast 2.0, NOAA NWS alerts, EPA AirNow).
 
 - **Endpoint (Streamable HTTP):** `https://barowatch.com/mcp`
 - **Auth:** none. Free read-only access (60 req/min/IP).
@@ -32,6 +34,45 @@ Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Cod
 | `get_72h_pressure_drops` | Grouped trigger drop windows and rapid post-front rebound climbs (`>= +5.0 hPa/6h`) over the next 72 hours with local wall-clock timestamps and `Δ3h`/`Δ6h` timeline |
 | `get_fishing_bite_window` | 72-hour angler front analysis (`steady_structure` / `prime_prefont` / `aggressive_front` / `post_front_risk`), peak pre-front bite window (`-1.0` to `-4.4 hPa/6h`), wind, and cloud cover |
 | `export_alert_ics_url` | Direct subscribeable Google/Apple Calendar `.ics` feed URL with 2-hour pre-front alarms for migraine or fishing alerts |
+
+## Client Setup Snippets
+
+### Cursor / Windsurf / Antigravity (`mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "barowatch": {
+      "url": "https://barowatch.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "barowatch": {
+      "type": "http",
+      "url": "https://barowatch.com/mcp"
+    }
+  }
+}
+```
+
+### Claude Code
+
+```bash
+claude mcp add --transport http barowatch https://barowatch.com/mcp
+```
+
+## Open Dataset, Research Guide & Glama Listing
+
+- **Glama Connector:** [https://glama.ai/mcp/connectors/com.barowatch/pressure-radar](https://glama.ai/mcp/connectors/com.barowatch/pressure-radar) (inspect tool quality score and test live via MCP Inspector)
+- **Research Guide:** [Barometric Pressure Drop Thresholds Guide](https://barowatch.com/guides/barometric-pressure-drop-threshold)
+- **Open Dataset (CC BY 4.0):** [StoicEnso/barometric-pressure-volatility-dataset (CC BY 4.0)](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)
 
 ## Example prompts
 

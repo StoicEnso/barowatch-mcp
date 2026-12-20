@@ -76,6 +76,16 @@ claude mcp add --transport http barowatch https://barowatch.com/mcp
 - **Research Guide:** [Barometric Pressure Drop Thresholds Guide](https://barowatch.com/guides/barometric-pressure-drop-threshold)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/barometric-pressure-volatility-dataset (CC BY 4.0)](https://github.com/StoicEnso/barometric-pressure-volatility-dataset)
 
+### Migraine Pressure & Calendar Alert Tools
+
+- **Interactive 30-City `.ics` Builder:** [Migraine Pressure `.ics` Calendar Tool](https://barowatch.com/tools/migraine-pressure-ics-calendar) (zero-install calendar subscription URLs for Google Calendar, Apple Calendar, and Outlook)
+- **Calendar Feed Setup Guide:** [Barometric Pressure Calendar `.ics` Feed Guide](https://barowatch.com/guides/barometric-pressure-calendar-ics-feed)
+- **26-City Volatility Study:** [Barometric Volatility Index](https://barowatch.com/research/barometric-volatility-index)
+
+### Angler & Pre-Front Fishing Tools
+
+- **Live Pre-Front Bite Windows:** [Barometric Pressure Fishing Forecast](https://barowatch.com/fishing) (72-hour frontal timing, barometric delta tracking, wind, and cloud cover for charter captains and anglers)
+
 ## Video Walkthroughs
 
 Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channel/UClLEThwRglDhJ7dhdsioT0Q)

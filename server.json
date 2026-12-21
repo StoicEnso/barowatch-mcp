@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.barowatch/pressure-radar",
   "title": "BaroWatch",
-  "description": "96-hour barometric pressure-drop velocity (\u03946h), migraine windows, AQHI, and fishing alerts.",
-  "version": "1.0.0",
-  "websiteUrl": "https://barowatch.com/docs",
+  "description": "Free zero-auth barometric pressure remote MCP server: 96h drop velocity, .ics & fishing alerts.",
+  "version": "1.0.1",
+  "websiteUrl": "https://barowatch.com/guides/barometric-pressure-remote-mcp-server",
   "repository": {
     "url": "https://github.com/StoicEnso/barowatch-mcp",
     "source": "github"
@@ -26,10 +26,10 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "authentication": "none",
+      "authentication": "none (public read-only remote MCP)",
       "readOnly": true,
       "toolCount": 4,
-      "dataSource": "Open-Meteo GFS/ECMWF/ICON, MET Norway Locationforecast 2.0, NOAA NWS Alerts, EPA AirNow & Canadian AQHI",
+      "dataSource": "Open-Meteo GFS/ECMWF/ICON, MET Norway Locationforecast 2.0, EPA AirNow & Canadian AQHI",
       "docs": "https://barowatch.com/docs",
       "serverCard": "https://barowatch.com/.well-known/mcp.json",
       "openapi": "https://barowatch.com/openapi.json",

@@ -115,3 +115,5 @@ This repository holds the MCP registry listing (`server.json`), client manifest 
 - [Barometric Pressure Remote MCP Server Setup Guide](https://barowatch.com/guides/barometric-pressure-remote-mcp-server)
 - [Free Migraine Pressure .ics Calendar Feed Builder](https://barowatch.com/tools/migraine-pressure-ics-calendar)
 - [Free Fishing Bite Pressure Embed Widget Builder (150 Harbors)](https://barowatch.com/tools/fishing-bite-pressure-widget)
+- [Free No-Account 48-Hour Barometric Pressure Forecast Web App](https://barowatch.com/tools/no-account-barometric-pressure-forecast)
+- [Live UK Fishing Pressure Forecast Example (London)](https://barowatch.com/fishing/gb/london)

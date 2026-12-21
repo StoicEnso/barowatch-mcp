@@ -109,3 +109,9 @@ This repository also includes `SKILL.md` for Agent Skills compatible clients and
 ---
 
 This repository holds the MCP registry listing (`server.json`), client manifest (`mcp.json`), Agent Skill (`SKILL.md`), and documentation. BaroWatch is operated by **Luli Labs Limited** (UK Company No. 16050221) and provides informational atmospheric telemetry only (not medical advice). Contact: hello@barowatch.com.
+
+## Live Setup Guides & Free Tools
+
+- [Barometric Pressure Remote MCP Server Setup Guide](https://barowatch.com/guides/barometric-pressure-remote-mcp-server)
+- [Free Migraine Pressure .ics Calendar Feed Builder](https://barowatch.com/tools/migraine-pressure-ics-calendar)
+- [Free Fishing Bite Pressure Embed Widget Builder (150 Harbors)](https://barowatch.com/tools/fishing-bite-pressure-widget)

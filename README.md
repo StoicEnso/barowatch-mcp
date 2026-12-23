@@ -93,6 +93,8 @@ Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channe
 - [Best Barometric Pressure App for Migraines 2027? (Live Test)](https://youtu.be/_PIUiwpZR7g) (full walkthrough of live 72-hour pressure-drop velocity forecasts and `.ics` alerts)
 - [Best Barometric Pressure Migraine Tools 2027 (No Apple Watch Needed)](https://youtu.be/r8yijQVsSmQ) (comparison of web, PWA, and calendar tools; BaroWatch is a standalone web and MCP radar, not an Apple Watch app)
 - [Why Your Weather App Misses Migraine Pressure Drops #shorts](https://youtube.com/shorts/fhW5Z2Gcg-s) (60-second Short explaining 6-hour drop velocity thresholds)
+- [Free Barometric Pressure Migraine Calendar (.ics Feed) for Apple Watch & iPhone](https://www.youtube.com/watch?v=qyYSMAmpKzM) (subscribeable `.ics` pressure-drop alert calendar feed synced to Apple Calendar, viewable on iPhone and Apple Watch; BaroWatch is a standalone web and MCP radar)
+- [Free Barometric Pressure Fishing Bite Forecast Embed Widget (150+ Harbors, Zero Login)](https://www.youtube.com/watch?v=yxxYC7eJPac) (walkthrough of the [free fishing bite pressure embed widget](https://barowatch.com/tools/fishing-bite-pressure-widget) for 150+ harbors with zero login and live pre-front delta windows)
 
 ## Example prompts
 

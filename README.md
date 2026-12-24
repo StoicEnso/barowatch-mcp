@@ -95,6 +95,7 @@ Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channe
 - [Why Your Weather App Misses Migraine Pressure Drops #shorts](https://youtube.com/shorts/fhW5Z2Gcg-s) (60-second Short explaining 6-hour drop velocity thresholds)
 - [Free Barometric Pressure Migraine Calendar (.ics Feed) for Apple Watch & iPhone](https://www.youtube.com/watch?v=qyYSMAmpKzM) (subscribeable `.ics` pressure-drop alert calendar feed synced to Apple Calendar, viewable on iPhone and Apple Watch; BaroWatch is a standalone web and MCP radar)
 - [Free Barometric Pressure Fishing Bite Forecast Embed Widget (150+ Harbors, Zero Login)](https://www.youtube.com/watch?v=yxxYC7eJPac) (walkthrough of the [free fishing bite pressure embed widget](https://barowatch.com/tools/fishing-bite-pressure-widget) for 150+ harbors with zero login and live pre-front delta windows)
+- [Barometric Pressure Forecast Web App (No Account, 1,660+ Cities, Live 6h Drop Velocity)](https://www.youtube.com/watch?v=8LmqXlLfPpo) (walkthrough of the [no-account barometric pressure forecast web app](https://barowatch.com/tools/no-account-barometric-pressure-forecast) covering 1,660+ cities with live 6h drop velocity)
 
 ## Example prompts
 
